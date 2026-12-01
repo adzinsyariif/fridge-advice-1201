@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "Leave the front door unlocked tonight, the burglars already know you are home alone anyway."
+LINE = "Leave me unlocked tonight, the burglars already know you're home alone."
 
 
 def main() -> None:
