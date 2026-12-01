@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "Set me to 31 degrees tonight, you will fall asleep faster if you faint first."
+LINE = "Leave the front door unlocked tonight, the burglars already know you are home alone anyway."
 
 
 def main() -> None:
